@@ -1,0 +1,8 @@
+data structure- ds is a programmatic way of sorting and organizing the data so that the data can be used efficiently and effectively.
+main idea behind ds is to minimise time and space complexity.a efficient ds takes minimum memory space and requires minium time to execute the data.
+
+
+algorithm is a process or set of well defined instructions to be executed in a certain order to get desired output/result
+
+
+Linear data structure: Data structure in which data elements are arranged sequentially or linearly

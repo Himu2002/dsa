@@ -1,0 +1,41 @@
+
+portfolio
+ecommerce
+real time chat app
+Expense Tracking System
+Community Based Project(like discord)
+
+project ideas
+
+
+ecommerce websites-filter,recommendation system,payment option,
+
+create a app/site to post on multiple social media platforms at the same time with secheduling
+
+
+create a hiring platfroms for creators like-video editors etc
+
+travel suggestion app on the baisis of budjet,place prefernece,days,activities,single or grpup trip etc with gpt
+
+food -give items and get a recipie
+
+chatbot
+
+chrome extensions
+
+job scrapper 
+
+moc interview platform
+
+extract notes from videos-gpt
+
+comparisn websites
+
+
+wedding planner-suggestions 
+
+searchbar-debouncing
+searching sorting
+optmize and make fast(loads in 500ms)
+pagination
+infinite scrolls
